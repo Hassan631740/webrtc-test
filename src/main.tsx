@@ -14,6 +14,7 @@ ReactDOM.createRoot(document.getElementById('root')!).render(
       <BrowserRouter>
         <Routes>
           <Route path="/login" element={<LoginPage />} />
+          <Route path="/auth/login" element={<Navigate to="/login" replace />} />
           <Route
             path="/user"
             element={
